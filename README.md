@@ -29,11 +29,8 @@ Remake of [Gitguy268/Vinyl-Player](https://github.com/Gitguy268/Vinyl-Player). S
 |---|---|
 | ![Wood theme](screenshots/wood.png) | ![Clear theme](screenshots/clear.png) |
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/realistic-vinyl-player](https://gitguy268.github.io/realistic-vinyl-player/) · [realistic-vinyl-player.vercel.app](https://realistic-vinyl-player.vercel.app)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -46,7 +43,6 @@ Remake of [Gitguy268/Vinyl-Player](https://github.com/Gitguy268/Vinyl-Player). S
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
 
 3. **Optional: try it without music** by adding `?demo` to the address. It loads three short synthesized tracks.
-<!-- run-steps:end -->
 
 ## Run it
 
